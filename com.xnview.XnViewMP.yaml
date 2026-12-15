@@ -40,8 +40,8 @@ modules:
       - /share/examples
     sources:
       - type: archive
-        url: https://kerberos.org/dist/krb5/1.22/krb5-1.22.3.tar.gz
-        sha256: fe90af8441ad9fa9b064b8e53077cefb782a96f8a68276b031dc54af1789ff0b
+        url: https://kerberos.org/dist/krb5/1.22/krb5-1.22.4.tar.gz
+        sha256: f5e132ab96875c4baeadaa14073ee90c10af30da69c1be931a19410fd47cd06d
         x-checker-data:
           type: anitya
           project-id: 13287
@@ -64,8 +64,8 @@ modules:
         done
     sources:
       - type: archive
-        url: https://download.xnview.com/versions/XnView_MP/XnView_MP-1.12.3-linux-x64.tgz
-        sha256: 54d86e4aaa5996c9a6be53e65b0cbb271d56b3e8d5b9d9b7e6df2917c91b5339
+        url: https://download.xnview.com/versions/XnView_MP/XnView_MP-1.12.4-linux-x64.tgz
+        sha256: de476ee40ff3239f05848ebddc2887fd0d6b19f27dd2bfa815190baba44707ac
         strip-components: 0
         x-checker-data:
           type: html
